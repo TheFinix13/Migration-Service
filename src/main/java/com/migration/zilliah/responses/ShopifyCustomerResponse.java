@@ -12,6 +12,6 @@ import java.util.List;
 @AllArgsConstructor
 @NoArgsConstructor
 public class ShopifyCustomerResponse {
-    @JsonProperty
+    @JsonProperty("customers")
     private List<ShopifyCustomer> customers;
 }
